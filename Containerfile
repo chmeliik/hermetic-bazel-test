@@ -1,4 +1,4 @@
-FROM quay.io/konflux-ci/bazel6-ubi9:latest@sha256:41fb03ce654a3978ca57584ad26c23c97a1179e364cfa3468bc8c5527d8df0d4
+FROM quay.io/konflux-ci/bazel6-ubi9:latest@sha256:00456a3427a08bf0d36e62a3f1496f8a908373b15558bbb5bf2d243c10422cd2
 
 # Prepare Bazel workspace
 WORKDIR /workspace
